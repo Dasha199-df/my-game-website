@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Books</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="logo">
+    </a>
+
+    <div class="welcome">
+        ДОБРО ПОЖАЛОВАТЬ В МИР КНИГ!
+    </div>
+
+    <div class="phone">
+        <a href="tel:+79991506765">7 999 150 67 65</a>
+    </div>
+
+</header>
+
+
+<nav>
+
+    <a href="#" id="catalogBtn">☰ Каталог</a>
+
+    <div class="nav-center">
+        <a href="#new">Новинки</a>
+        <a href="#hits">Хиты продаж</a>
+    </div>
+
+    <a href="cart.html" class="cart-nav">
+        <img src="images/cart.png">
+    </a>
+
+</nav>
+
+
+<div class="catalog-menu" id="catalogMenu">
+    <a href="fiction.html">Художественная литература</a>
+    <a href="study.html">Учебная литература</a>
+</div>
+<main>
+
+<h2 id="new">НОВИНКИ</h2>
+
+<div class="books">
+
+<div class="book">
+<img src="images/1.png">
+<p class="price">679</p>
+<p class="title">Ничья на карусели</p>
+<p class="author">Харуки Мураками</p>
+<button onclick="addToCart('Ничья на карусели','Харуки Мураками',679,'images/1.png')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/2.jpg">
+<p class="price">558</p>
+<p class="title">Уйти нельзя остаться</p>
+<p class="author">Татьяна Гармаш-Роффе</p>
+<button onclick="addToCart('Уйти нельзя остаться','Татьяна Гармаш-Роффе',558,'images/2.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/3.jpg">
+<p class="price">700</p>
+<p class="title">О происхождении Рюрика</p>
+<p class="author">Фридрих Крузе Николай Беляев</p>
+<button onclick="addToCart('Рюрик','Фридрих Крузе',700,'images/3.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/4.jpg">
+<p class="price">435</p>
+<p class="title">Закон "Белых ночей"</p>
+<p class="author">Юлия Ефимова</p>
+<button onclick="addToCart('Закон Белых ночей','Юлия Ефимова',435,'images/4.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/5.jpg">
+<p class="price">1500</p>
+<p class="title">EMINEM на пределе возможного</p>
+<p class="author">Елизавета Бута</p>
+<button onclick="addToCart('EMINEM','Елизавета Бута',1500,'images/5.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/6.jpg">
+<p class="price">950</p>
+<p class="title">Спасая Винсента</p>
+<p class="author">Джоан Фериандес</p>
+<button onclick="addToCart('Спасая Винсента','Джоан Фериандес',950,'images/6.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/7.jpg">
+<p class="price">677</p>
+<p class="title">Черная птица</p>
+<p class="author">Александр Лозневой</p>
+<button onclick="addToCart('Черная птица','Александр Лозневой',677,'images/7.jpg')">Купить</button>
+</div>
+
+</div>
+
+<h2 id="hits">ХИТЫ ПРОДАЖ</h2>
+
+<div class="books">
+
+<div class="book">
+<img src="images/8.jpg">
+<p class="price">299</p>
+<p class="title">Мы</p>
+<p class="author">Евгений Замятин</p>
+<button onclick="addToCart('Мы','Евгений Замятин',299,'images/8.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/9.jpg">
+<p class="price">500</p>
+<p class="title">Кафе на краю земли</p>
+<p class="author">Джон Стрелеки</p>
+<button onclick="addToCart('Кафе на краю земли','Джон Стрелеки',500,'images/9.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/10.jpg">
+<p class="price">1200</p>
+<p class="title">Гарри Поттер и философский камень</p>
+<p class="author">Д.Ж.К. Роулинг</p>
+<button onclick="addToCart('Гарри Поттер','Д.Ж.К. Роулинг',1200,'images/10.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/11.jpg">
+<p class="price">1049</p>
+<p class="title">Цитаты, которые мы случайно выучили наизусть</p>
+<p class="author">Смешарики</p>
+<button onclick="addToCart('Цитаты','Смешарики',1049,'images/11.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/12.jpg">
+<p class="price">800</p>
+<p class="title">Коралина</p>
+<p class="author">Нил Гейман</p>
+<button onclick="addToCart('Коралина','Нил Гейман',800,'images/12.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/13.jpg">
+<p class="price">299</p>
+<p class="title">Теория всего</p>
+<p class="author">Стивен Хокинг</p>
+<button onclick="addToCart('Теория всего','Стивенг',299,'images/13.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/14.jpg">
+<p class="price">1000</p>
+<p class="title">CHANEL</p>
+<p class="author">Эмма Бакстер-Райт</p>
+<button onclick="addToCart('CHANEL','Эмма Бакстер-Райт',1000,'images/14.jpg')">Купить</button>
+</div>
+
+</div>
+
+</main>
+
+<footer>
+
+<div class="contacts">
+    <p>7 999 150 67 65</p>
+    <a href="mailto:BOOKS@gmail.com">BOOKS@gmail.com</a>
+</div>
+
+<div class="socials">
+    <a href="https://t.me/"><img src="images/tg.png"></a>
+    <a href="https://vk.com/"><img src="images/vk.png"></a>
+    <a href="https://instagram.com/"><img src="images/inst.png"></a>
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html> 

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Учебная литература</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<a href="index.html" class="logo">
+    <img src="images/logo.png">
+</a>
+
+<div class="welcome">
+    ДОБРО ПОЖАЛОВАТЬ В МИР КНИГ!
+</div>
+
+<div class="phone">
+    <a href="tel:+79991506765">7 999 150 67 65</a>
+</div>
+
+</header>
+
+<nav>
+
+<a href="index.html" id="catalogBtn">☰ Каталог</a>
+
+<div class="nav-center">
+    <a href="index.html#new">Новинки</a>
+    <a href="index.html#hits">Хиты продаж</a>
+</div>
+
+<a href="cart.html" class="cart-nav">
+    <img src="images/cart.png">
+</a>
+
+</nav>
+
+<div class="catalog-menu" id="catalogMenu">
+    <a href="fiction.html">Художественная литература</a>
+    <a href="study.html">Учебная литература</a>
+</div>
+
+<main>
+
+<h2>УЧЕБНАЯ ЛИТЕРАТУРА</h2>
+
+<div class="books">
+
+<div class="book">
+<img src="images/s1.png">
+<p class="price">449</p>
+<p class="title">Атлас 9 класс</p>
+<p class="author">Приваловский Алексей</p>
+<button onclick="addToCart('Атлас 9 класс','Приваловский Алексей',449,'images/s1.png')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/s2.jpg">
+<p class="price">250</p>
+<p class="title">Крокодил Гена и его друья</p>
+<p class="author">Э.Успенский</p>
+<button onclick="addToCart('Крокодил Гена и его друзья','Э.Успенский',250,'images/s2.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/s3.jpg">
+<p class="price">160</p>
+<p class="title">Малыш и Карлсон</p>
+<p class="author">Астрид Линдгрен</p>
+<button onclick="addToCart('Малыш и Карлсон','Астрид Линдгрен',160,'images/s3.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/s4.jpg">
+<p class="price">233</p>
+<p class="title">Рабочая тетрадь 3 класс</p>
+<p class="author">Г.А. Козина</p>
+<button onclick="addToCart('Рабочая тетрадь','Г.А.Козина',233,'images/s4.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/s5.jpg">
+<p class="price">289</p>
+<p class="title">Грамматика английского языка</p>
+<p class="author">Е.А.Барашкова</p>
+<button onclick="addToCart('Грамматика английского языка','Е.А.Барашкова',289,'images/s5.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/s6.jpg">
+<p class="price">733</p>
+<p class="title">ЕГЭ Биология</p>
+<p class="author">Напольская, Ильиных</p>
+<button onclick="addToCart('ЕГЭ Биология','Напольская, Ильиных',733,'images/s6.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/s7.jpg">
+<p class="price">120</p>
+<p class="title">Алые паруса</p>
+<p class="author">Александр Грин</p>
+<button onclick="addToCart('Алые паруса','Александр Грин',120,'images/s7.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/s8.jpg">
+<p class="price">500</p>
+<p class="title">Школьные чтения</p>
+<p class="author">Паустовский</p>
+<button onclick="addToCart('Чтения','Паустовский',500,'images/s8.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/s9.jpg">
+<p class="price">1800</p>
+<p class="title">Литература 6 класс</p>
+<p class="author">Коровина Вера</p>
+<button onclick="addToCart('Литература 6 класс','Коровина Вера',1800,'images/s9.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/s10.jpg">
+<p class="price">399</p>
+<p class="title">Английский 4 класс</p>
+<p class="author">Юшина Дарья</p>
+<button onclick="addToCart('Английский 4 класс','Юшина Дарья',399,'images/s10.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/s11.jpg">
+<p class="price">869</p>
+<p class="title">ЕГЭ Математика</p>
+<p class="author">Ященко</p>
+<button onclick="addToCart('ЕГЭ Математика','Ященко',869,'images/s11.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/s12.jpg">
+<p class="price">655</p>
+<p class="title">Зачетные работы по химии</p>
+<p class="author">Боровских Татьяна</p>
+<button onclick="addToCart('Зачетные работы по химии','Боровских Татьяна',655,'images/s12.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/s13.jpg">
+<p class="price">150</p>
+<p class="title">Прописи дошкольника</p>
+<p class="author">Черноиванова Наталья</p>
+<button onclick="addToCart('Прописи дошкольника','Черноиванова Наталья',150,'images/s13.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/s14.jpg">
+<p class="price">1299</p>
+<p class="title">Web на практике</p>
+<p class="author">Кириченко Александр</p>
+<button onclick="addToCart('Web на практике','Кириченко Александр',1299,'images/s14.jpg')">Купить</button>
+</div>
+
+</div>
+
+</main>
+
+<footer>
+
+<div class="contacts">
+    <p>7 999 150 67 65</p>
+    <a href="mailto:BOOKS@gmail.com">BOOKS@gmail.com</a>
+</div>
+
+<div class="socials">
+    <a href="https://t.me/"><img src="images/tg.png"></a>
+    <a href="https://vk.com/"><img src="images/vk.png"></a>
+    <a href="https://instagram.com/"><img src="images/inst.png"></a>
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

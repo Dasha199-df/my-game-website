@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Художественная литература</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<a href="index.html" class="logo">
+    <img src="images/logo.png">
+</a>
+
+<div class="welcome">
+    ДОБРО ПОЖАЛОВАТЬ В МИР КНИГ!
+</div>
+
+<div class="phone">
+    <a href="tel:+79991506765">7 999 150 67 65</a>
+</div>
+
+</header>
+
+<nav>
+
+<a href="index.html" id="catalogBtn">☰ Каталог</a>
+
+<div class="nav-center">
+    <a href="index.html#new">Новинки</a>
+    <a href="index.html#hits">Хиты продаж</a>
+</div>
+
+<a href="cart.html" class="cart-nav">
+    <img src="images/cart.png">
+</a>
+
+</nav>
+
+<div class="catalog-menu" id="catalogMenu">
+    <a href="fiction.html">Художественная литература</a>
+    <a href="study.html">Учебная литература</a>
+</div>
+
+<main>
+
+<h2>ХУДОЖЕСТВЕННАЯ ЛИТЕРАТУРА</h2>
+
+<div class="books">
+
+<div class="book">
+<img src="images/f1.jpg">
+<p class="price">679</p>
+<p class="title">Клуб неисправимых оптимистов</p>
+<p class="author">Жан-Мишель Генассия</p>
+<button onclick="addToCart('Клуб неисправимых оптимистов','Жан-Мишель Генассия',679,'images/f1.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/f2.jpg">
+<p class="price">600</p>
+<p class="title">Спорим, это судьба?</p>
+<p class="author">Софи Анри</p>
+<button onclick="addToCart('Спорим,это судьба?','Софи Анри',600,'images/f2.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/f3.jpg">
+<p class="price">999</p>
+<p class="title">Две Дианы</p>
+<p class="author">Александр Дюма</p>
+<button onclick="addToCart('Две Дианы','Александр Дюма',999,'images/f3.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/f4.jpg">
+<p class="price">1300</p>
+<p class="title">Мастер и Маргарита</p>
+<p class="author">Михаил Булгаков</p>
+<button onclick="addToCart('Мастер и Маргарита','Михаил Булгаков',1300,'images/f4.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/f5.jpg">
+<p class="price">289</p>
+<p class="title">Убить пересмешника</p>
+<p class="author">Харпер Ли</p>
+<button onclick="addToCart('Убить пересмешника','Харпер Ли',289,'images/f5.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/f6.jpg">
+<p class="price">733</p>
+<p class="title">Безнадега</p>
+<p class="author">Стивен Кинг</p>
+<button onclick="addToCart('Безнадега','Стивен Кинг',733,'images/f6.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/f7.jpg">
+<p class="price">1050</p>
+<p class="title">Романовы</p>
+<p class="author">Сергей Козлов</p>
+<button onclick="addToCart('Романовы','Сергей Козлов',1050,'images/f7.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/f8.jpg">
+<p class="price">500</p>
+<p class="title">Золотой сын</p>
+<p class="author">Пирс Браун</p>
+<button onclick="addToCart('Золотой сын','Пирс Браун',500,'images/f8.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/f9.jpg">
+<p class="price">350</p>
+<p class="title">Грозовой перевал</p>
+<p class="author">Эмили Бронте</p>
+<button onclick="addToCart('Грозовой перевал','Эмили Бронте',350,'images/f9.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/f10.jpg">
+<p class="price">1200</p>
+<p class="title">Искра вечного пламени</p>
+<p class="author">Пенн Коул</p>
+<button onclick="addToCart('Искра вечного пламени','Пенн Коул',1200,'images/f10.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/f11.jpg">
+<p class="price">800</p>
+<p class="title">Замок Броуди</p>
+<p class="author">Арчибальд Кронин</p>
+<button onclick="addToCart('Замок Броуди','Арчибальд Кронин',800,'images/f11.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/f12.jpg">
+<p class="price">655</p>
+<p class="title">Восхождение</p>
+<p class="author">Николас Бридж</p>
+<button onclick="addToCart('Восхождение','Николас Бридж',655,'images/f12.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/f13.jpg">
+<p class="price">299</p>
+<p class="title">На западном фронте без перемен</p>
+<p class="author">Эрих Мария Ремарк</p>
+<button onclick="addToCart('На западном Фронте без перемен','Эриъ Мария Ремарк',299,'images/f13.jpg')">Купить</button>
+</div>
+
+<div class="book">
+<img src="images/f14.jpg">
+<p class="price">400</p>
+<p class="title">Кладбище домашних животных</p>
+<p class="author">Стивен Кинг</p>
+<button onclick="addToCart('Кладбище домашних животных','Стивен Кинг',400,'images/f14.jpg')">Купить</button>
+</div>
+
+</div>
+
+</main>
+
+<footer>
+
+<div class="contacts">
+    <p>7 999 150 67 65</p>
+    <a href="mailto:BOOKS@gmail.com">BOOKS@gmail.com</a>
+</div>
+
+<div class="socials">
+    <a href="https://t.me/"><img src="images/tg.png"></a>
+    <a href="https://vk.com/"><img src="images/vk.png"></a>
+    <a href="https://instagram.com/"><img src="images/inst.png"></a>
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html> 
